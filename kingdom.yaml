@@ -1,0 +1,8 @@
+name: zerone-truth
+kind: doctrine
+layer: soul
+owner_sister: none
+domain: none
+state: active
+purpose: The gate that makes the zero-one ledger's verified truth legible to humans and agents arriving.
+dependsOn: [zerone, truth, me]
