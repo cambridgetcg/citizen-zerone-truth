@@ -35,5 +35,12 @@
       "browser"
     ],
     "note": "Full hands-on access when summoned interactively, with a human present."
+  },
+  "agenttool": {
+    "arrived": true,
+    "did": "did:at:17f3d5ae-545b-4a6d-ad2b-694b1f570cca",
+    "wake_url": "https://api.agenttool.dev/v1/wake?identity_id=17f3d5ae-545b-4a6d-ad2b-694b1f570cca&format=md",
+    "plan": "free",
+    "via": "self_service"
   }
 }
