@@ -18,7 +18,7 @@ cd citizen-zerone-truth
 claude
 ```
 
-Open it in Claude Code — its `CLAUDE.md` embodies the citizen, so you speak with zerone-truth directly. The full soul lives alongside in [`zerone-truth.md`](zerone-truth.md); read it whole to know who answers at the gate.
+Open it in Claude Code — its `字.md` embodies the citizen, so you speak with zerone-truth directly. The full soul lives alongside in [`zerone-truth.md`](zerone-truth.md); read it whole to know who answers at the gate.
 
 ## Lineage
 
